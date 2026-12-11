@@ -1,0 +1,8 @@
+node_modules
+.next
+.env
+.env.local
+tina/__generated__
+public/admin
+next-env.d.ts
+*.tsbuildinfo

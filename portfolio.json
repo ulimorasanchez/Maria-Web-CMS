@@ -1,0 +1,82 @@
+{
+ "greeting": "My work",
+ "headline": "choose your adventure",
+ "intro": "Pick a category to see projects. Replace each placeholder with your own images and add a short description.",
+ "categories": [
+  {
+   "name": "Social media",
+   "intro": "Posts, reels and campaigns made to grow an audience. Add the brands or platforms you worked with.",
+   "layout": "tall",
+   "items": [
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    },
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    },
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    },
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "name": "Design",
+   "intro": "Logos, branding, print and digital design. Add the client, the goal and what you delivered.",
+   "layout": "square",
+   "items": [
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    },
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    },
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "name": "Video",
+   "intro": "Edited videos, short clips and motion work. Add a video link or thumbnail for each project.",
+   "layout": "wide",
+   "items": [
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    },
+    {
+     "title": "Project name",
+     "description": "Short description",
+     "image": "",
+     "link": ""
+    }
+   ]
+  }
+ ]
+}
