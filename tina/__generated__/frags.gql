@@ -1,0 +1,56 @@
+fragment SiteParts on Site {
+  __typename
+  title
+  announcement
+  brand
+  footer
+  about {
+    __typename
+    greeting
+    headline
+    intro
+    heroButton
+    photo
+    storyLabel
+    storyTitle
+    story
+    resumeUrl
+    knownTitle
+    known
+    knownText
+    workTitle
+    workText
+    workButton
+    photo2
+  }
+  contact {
+    __typename
+    greeting
+    headline
+    intro
+    email
+    instagram
+    tiktok
+    youtube
+  }
+}
+
+fragment PortfolioParts on Portfolio {
+  __typename
+  greeting
+  headline
+  intro
+  categories {
+    __typename
+    name
+    intro
+    layout
+    items {
+      __typename
+      title
+      description
+      image
+      link
+    }
+  }
+}
