@@ -33,5 +33,25 @@
     "instagram": "",
     "tiktok": "",
     "youtube": ""
+  },
+  "theme": {
+    "background": "#fbf1ea",
+    "peach": "#f6c7b0",
+    "sage": "#a6c4b0",
+    "mustard": "#d49a1f",
+    "teal": "#2f7f78",
+    "ink": "#4a3a36",
+    "card": "#fff9f5",
+    "onmustard": "#3a2a10",
+    "headingFont": "Chicle",
+    "bodyFont": "Poppins",
+    "bodySize": 16,
+    "headingScale": 1,
+    "logo": "",
+    "logoHeight": 48,
+    "flower": "",
+    "bgImage": "",
+    "showShapes": true,
+    "followDark": true
   }
 }
