@@ -1,8 +1,25 @@
 {
-  "title": "Studio Name | Creator, Designer, Video Maker",
+  "title": "Maria Claudia | Creative Designer",
   "announcement": "Add a short announcement or tagline here",
   "brand": "El website de Maria",
-  "footer": "© Studio Name. Made with a lot of color.",
+  "footer": "© Maria Claudia Creative Designer. 2027.",
+  "theme": {
+    "background": "#fbf1ea",
+    "peach": "#f6c7b0",
+    "sage": "#a6c4b0",
+    "mustard": "#d49a1f",
+    "teal": "#2f7f78",
+    "ink": "#4a3a36",
+    "card": "#fff9f5",
+    "onmustard": "#3a2a10",
+    "headingFont": "Chicle",
+    "bodyFont": "Poppins",
+    "bodySize": 16,
+    "headingScale": 1,
+    "logoHeight": 48,
+    "showShapes": true,
+    "followDark": true
+  },
   "about": {
     "greeting": "Hey there, I’m Your Name",
     "headline": "creating joy\nin your day",
@@ -33,25 +50,5 @@
     "instagram": "",
     "tiktok": "",
     "youtube": ""
-  },
-  "theme": {
-    "background": "#fbf1ea",
-    "peach": "#f6c7b0",
-    "sage": "#a6c4b0",
-    "mustard": "#d49a1f",
-    "teal": "#2f7f78",
-    "ink": "#4a3a36",
-    "card": "#fff9f5",
-    "onmustard": "#3a2a10",
-    "headingFont": "Chicle",
-    "bodyFont": "Poppins",
-    "bodySize": 16,
-    "headingScale": 1,
-    "logo": "",
-    "logoHeight": 48,
-    "flower": "",
-    "bgImage": "",
-    "showShapes": true,
-    "followDark": true
   }
 }
