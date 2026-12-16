@@ -30,16 +30,18 @@
     "storyTitle": "The Many Sides of Me",
     "story": "Hi, I'm Maria Claudia! And before we go any further, a little fun fact: Claudia is actually my middle name, not my last name (a surprisingly common misconception!). I love being called by both names whenever possible, so feel free to use them!\n\nI've never been someone who fits into just one creative box, and honestly, I love that about myself! As a digital designer with experience in everything from print and 3D design to social media, video editing, and digital marketing, I take pride in wearing many different hats.\n\nGrowing up with a multicultural background has influenced my taste in art, music, film, and design, all of which inspire the way I create. I love experimenting, learning new skills, and finding ways to bring my personal passions into my professional projects.\n\nBut for me, creativity isn't just about expressing myself. It's also about listening, adapting, collaborating and helping others bring their own ideas to life. I'm always evolving, always curious, and always excited to see what comes next. Because at the end of the day, your ideas deserve a little magic, and I'd love to help you find it!",
     "resumeUrl": "",
-    "knownTitle": "what I’m known for",
+    "knownTitle": "My Areas of Expertise",
     "known": [
       "Social media content",
       "Graphic design",
       "Video editing",
-      "Branding"
+      "Branding",
+      "Digital marketing",
+      "Event photography"
     ],
-    "knownText": "Add a line about your tools, experience or a fun fact people remember.",
-    "workTitle": "let’s work together",
-    "workText": "Have a project in mind? Tell me about it and I’ll get back to you soon.",
+    "knownText": "These are just some of the skills I've developed and the things I do best. But here's something else you should know about me: I love learning and challenging myself! I'm always open to exploring new ideas, understanding your needs, and finding creative ways to make things happen. Whether it's through the skills I already have or something new I get to learn along the way, I'm always up for the challenge!",
+    "workTitle": "Let's create together.",
+    "workText": "Have an idea that could use a little magic? Tell me all about it, and I'll get back to you soon!",
     "workButton": "Get in touch"
   },
   "contact": {
